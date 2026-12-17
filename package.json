@@ -1,0 +1,25 @@
+{
+  "name": "advanced-rag-engine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spriyanshu/advanced-rag-engine.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/spriyanshu/advanced-rag-engine/issues"
+  },
+  "homepage": "https://github.com/spriyanshu/advanced-rag-engine#readme",
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
